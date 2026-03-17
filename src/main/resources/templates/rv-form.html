@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>アンケート</title>
+</head>
+<body>
+	<form th:action="@{/rv-cf2}" method="post" th:object="${LikeForm}">
+		好きなタレント：<input type="text" th:field="*{tallentName}">
+		<br>
+		タレントの好きなところ：<input type="text" th:field="*{tLike}">
+	    
+		<button type="submit">アンケート内容を確認する</button>
+	</form>
+</body>
+</html>
