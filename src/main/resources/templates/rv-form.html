@@ -5,7 +5,7 @@
 <title>アンケート</title>
 </head>
 <body>
-	<form th:action="@{/rv-cf2}" method="post" th:object="${LikeForm}">
+	<form th:action="@{/rv-cf2}" method="post" th:object="${likeForm}">
 		好きなタレント：<input type="text" th:field="*{tallentName}">
 		<br>
 		タレントの好きなところ：<input type="text" th:field="*{tLike}">
